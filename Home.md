@@ -42,3 +42,33 @@
 | 38  | GND         | GND      | -             |
 | 39  | VSYS        | VSYS     | 5V            |
 | 40  | VBUS        | VBUS     | -             |
+
+
+
+## LED
+
+```python
+from time import sleep
+import machine
+
+LEDS = {
+    "ledA": machine.Pin(10, machine.Pin.OUT),
+    "ledB": machine.Pin(11, machine.Pin.OUT),
+}
+
+for led in LEDS.values():
+    led.on()
+    sleep(1)
+    led.off()
+    sleep(1)
+
+    led.on()
+    sleep(1)
+    led.off()
+    sleep(1)
+
+    led.on()
+    sleep(1)
+    led.off()
+    sleep(1)
+```
