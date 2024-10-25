@@ -158,5 +158,24 @@ for key, pwm in pwms.items():
     time.sleep(1)
 ```
 
+## スイッチ
+
+```python
+from machine import Pin
+import time
+
+sws = {
+    "swa": Pin(12, Pin.IN, Pin.PULL_UP),
+    "swb": Pin(13, Pin.IN, Pin.PULL_UP),
+    "swc": Pin(14, Pin.IN, Pin.PULL_UP),
+    "swd": Pin(15, Pin.IN, Pin.PULL_UP),
+}
+
+while True:
+    for key, sw in sws.items():
+        print(key, sw.value())
+    print("=" * 10)
+    time.sleep(0.5)
+```
 
 
