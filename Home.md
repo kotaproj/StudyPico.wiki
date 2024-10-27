@@ -25,9 +25,9 @@
 | 21  | GPIO16      | Reserve  | -             |
 | 22  | GPIO17      | Reserve  | -             |
 | 23  | GND         | GND      | -             |
-| 24  | GPIO18      | SG90     | D             |
-| 25  | GPIO19      | SG90     | C             |
-| 26  | GPIO20      | SG90     | B             |
+| 24  | GPIO18      | SG90     | B             |
+| 25  | GPIO19      | SG90     | D             |
+| 26  | GPIO20      | SG90     | C             |
 | 27  | GPIO21      | SG90     | A             |
 | 28  | GND         | GND      | -             |
 | 29  | GPIO22      | Reserve  | -             |
